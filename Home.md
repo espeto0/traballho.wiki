@@ -1,70 +1,133 @@
-##  Relatório sobre o Código: Jogo (Snake Game)
+ ## Especificação de Requisitos para um Jogo Caterpillar 
+25.10.2024
 
-### Funções dos Componentes
+CURSO TÉCNICO DE INFORMÁTICA
 
-|Nome    | Funções   |
-|----    | -------   |
-|Sansão  | Front-end |
-|Ailton  | Back-end  |
-|Alefi   | Back-end 2|
-|Fabiola | Analista  |
+Controle de Mudança e versão
 
-### Controle e Mudança
+|versão|Data|Mudança|Responsavel|
+|------|----|-------|-----------|
+|01|25/10/2024|Debater o Controle de Mudança e versão|Analista|
+|02|01/11/2024|Construção do código|Front-end e Back-end|
+|03|22/11/2024|Debater Mecânica do jogo|Back-end - 1,Back-end - 2|
 
-|Versão|  Data    |Mudança                  |Responsável               |
-|------|----      |-------                  |-----------               |
-|0.1   |25/10/2024|Debater o que será o jogo| Analista                 |
-|0.2   |01/11/2024|Construção do código     | Front-end e Back-end     |
-|0.3   |22/11/2024|Debater Mecânica do jogo | Back-end - 1,Back-end - 2|
+Funções dos Componentes
+|nome|funções|email|
+|----|-------|-----|
+|Sansão|Front-end|caang.2023119minf0009@aluno.ifpi.edu.br|
+|Ailton|Back-end|caang.2023119minf0019@aluno.ifpi.edu.br|
+|Alefi|Documentação|caang.2023119minf0010@aluno.ifpi.edu.br|
+|Fabiola|Analista|caang.2023119minf0018@aluno.ifpi.edu.br|
 
-##  Estrutura do Código
-###  1. Elementos HTML :
-  > * Pontuação: A pontuação é armazenada no elemento **score**, que é incrementado sempre que a cobra come um alimento.
+**1. Visão Geral**
 
->   * Tela de Menu: A tela de menu (elemento .**menu-screen**) aparece quando o jogo termina, mostrando a pontuação final e oferecendo a opção de reiniciar o 
->     jogo.
+_O jogo da Caterpillar é um clássico arcade no qual o jogador controla uma lagarta que cresce ao comer maçã. O objetivo é alcançar a maior pontuação possível, evitando que a lagarta se choque com ela mesma ou com as bordas da tela._
 
->   * Áudio: Um arquivo de áudio é carregado e tocado sempre que a cobra come um alimento
+**2. Situação Atual**
 
-### 2. Funções Principais:
+* _Cenário atual: Descrever a situação atual do mercado de jogos mobile, tendências, jogos similares e suas características._
+* _Necessidades do usuário: Identificar as necessidades e expectativas dos jogadores em relação a este tipo de jogo._
+* _Gargalos e oportunidades: Analisar os pontos fortes e fracos dos jogos existentes e identificar oportunidades para inovar._
 
-* ### Funções de Desenho:
-> * `drawFood()`: Desenha o alimento no canvas com uma cor aleatória e um efeito de sombra.
-> * `drawSnake()`: Desenha a cobrinha no canvas, com a cauda sendo diferenciada da cabeça (último segmento da cobra) por uma cor diferente.
-> * `drawGrid()`: Desenha uma grade no fundo do canvas, ajudando o jogador a visualizar melhor as coordenadas.
+**3. Situação Proposta**
 
-* ### Funções de Lógica de Jogo:
-> * `moveSnake()`: Move a cobra na direção atual. A direção é determinada pelas teclas de seta pressionadas pelo jogador.
-> * `chackEat()`: Verifica se a cabeça da cobra colidiu com o alimento. Se sim, a pontuação é aumentada e a cobra cresce, além de reposicionar o alimento em uma posição aleatória.
-> * `checkCollision()`: Verifica se houve uma colisão da cobra com as paredes ou com seu próprio corpo, o que termina o jogo.
+* _Visão do sistema: Descrever a visão de futuro para o jogo, incluindo suas características principais e benefícios para o usuário._
+* _Objetivos: Definir os objetivos específicos a serem alcançados com o desenvolvimento do jogo**_.
+* _Escopo: Detalhar as funcionalidades que serão implementadas no jogo.**_
 
-* ### Função de Game Over:
-> * `gameOver()`: Exibe a tela de menu e a pontuação final quando ocorre uma colisão ou o jogador sai dos limites.
+**4. Premissas**
+* _Assunções: Listar as suposições sobre as quais o projeto se baseia, como a disponibilidade de recursos, a tecnologia a ser utilizada e o comportamento do usuário._
+
+**5. Funcionalidades**
+
+* **Tela de Jogo:**
+
+> * _Campo de jogo bidimensional dividido em células._
+
+ > * _Representação visual clara da lagarta, das maçãs e das bordas.__
+
+> * _Exibição da pontuação atual.__
+
+* **Mecânica de Jogo:**
+ 
+> * _Movimento da lagarta controlado pelas teclas direcionais_
+
+> * _Aumento do tamanho da lagarta ao comer as maçãs._
+
+> * _Geração aleatória de maçã após serem consumidas._
+
+> * _Fim do jogo ao colidir com o próprio corpo ou com as bordas_
+
+> _Tela de game over com a pontuação final._
+
+* **Modos de Jogo:**
+
+> * _Modo clássico: Jogo padrão com bordas fixas._
+
+> * _Níveis: Diferentes níveis de dificuldade com velocidades de jogo e tamanhos de campo variáveis._
+
+* **Configurações:**
+
+> * _Seleção do tipo de controle (teclas)._
+
+* **Sons e Efeitos Visuais**
+
+> * _Sons para os movimentos da lagarta, consumo das maçãs e fim do jogo._
+
+> * _Efeitos visuais para a colisão e o crescimento da lagarta._
+
+**6. Requisitos Não Funcionais** 
+
+* _Plataformas: Web (browser), dispositivos móveis (Android, iOS)._
+
+* _Desempenho: Jogo fluido e responsivo, sem atrasos_.
+
+* * _Usabilidade: Interface intuitiva e fácil de aprender._
+
+* _Acessibilidade: Opções de acessibilidade para jogadores com necessidades especiais (ex: daltonismo, deficiência auditiva)._
+
+**7. Requisitos de Design**
+
+* _Interface Gráfica: Design clean e minimalista, com cores vibrantes e contrastantes._
+
+* _Experiência do Usuário: Jogo divertido e desafiador, com curva de aprendizado gradual._
+
+**8. Requisitos Técnicos**
+
+* _Linguagens de Programação: JavaScript, HTML5, CSS3._
+
+* _Framework: Utilizar um framework de desenvolvimento de jogos como Phaser e  PixiJS._
+
+* _Banco de Dados: Não é necessário para este jogo simples._
+
+* _Servidor: Não é necessário para a versão single-player._
+
+**9. Diagrama de Casos de Uso e classes**
+
+* _Casos de uso_
 
 
-### 3. Controles do Jogo:
-> * O jogador controla a cobra usando as setas do teclado (**ArrowRight, ArrowLeft, ArrowDown, ArrowUp**), mas a cobra não pode se mover na direção oposta à sua trajetória atual.
-> * Quando o jogo termina, o jogador pode clicar no botão "Play" para reiniciar o jogo
+* _Diagrama de classes_
 
 
-### 4. Funções Auxiliares:
+**10. Critérios de Aceitação**
 
-> * `randomNumber(min, max)`: Gera um número aleatório entre os valores min e max.
-> * `randomPosition()`: Gera uma posição aleatória válida dentro do grid para o alimento.
-> * `randomColor()`: Gera uma cor aleatória para o alimento.
+* _O jogador consegue iniciar e finalizar o jogo com sucesso._
 
-### Detalhes Técnicos
-### 1. Estrutura da Cobra:
-> * A cobra é representada por um array **snake**, onde cada elemento do array é um objeto contendo as propriedades  **x** e **y** , representando as coordenadas do segmento da cobra.
-> * A cabeça da cobra é o último elemento do array, e a cauda é o primeiro.
-### 2. Controle de Direção:
+* _A lagarta se move de acordo com as entradas do jogador._
 
-> * A direção inicial é indefinida, e as setas do teclado alteram a direção da cobra. A cobra não pode se mover para a direção oposta imediatamente (não pode ir da direita para a esquerda ou de cima para baixo e vice-versa).
-### 3. Detecção de Colisão:
-> * Colisão com as paredes: Se a cabeça da cobra ultrapassar os limites do canvas, o jogo termina.
-> * Colisão com o próprio corpo: Se a cabeça da cobra colidir com qualquer segmento do seu corpo, o jogo também termina.
-### 4. Comportamento de Alimentação:
-> * Quando a cobra come o alimento (quando as coordenadas da cabeça da cobra coincidem com as do alimento), a cobra cresce, a pontuação é incrementada, e o alimento é reposicionado em uma nova posição aleatória.
-> * O alimento nunca pode aparecer na mesma posição que a cobra.
+* * _As maçãs aparecem aleatoriamente no campo de jogo._
+
+* _A lagarta cresce ao comer maçã._
+
+* _O jogo termina quando a lagarta colide com ela mesma ou com as bordas._
+
+* _A pontuação é calculada corretamente._
+
+* _O jogo funciona em diferentes dispositivos e navegadores._
+
+
+
+
 
 
