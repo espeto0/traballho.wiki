@@ -106,8 +106,12 @@ _O jogo da Caterpillar é um clássico arcade no qual o jogador controla uma lag
 
 * _Casos de uso_
 
+![caso de uso](https://github.com/user-attachments/assets/5041c965-d8f6-40ac-bfb7-7949c5783b5e)
+
 
 * _Diagrama de classes_
+
+![Dclasses](https://github.com/user-attachments/assets/954c4c5f-499c-42fb-9c42-ae11037e6f6e)
 
 
 **10. Critérios de Aceitação**
